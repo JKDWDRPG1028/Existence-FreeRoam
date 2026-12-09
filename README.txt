@@ -1,3 +1,8 @@
-EXISTENCE: FREE ROAM — V1.0
-Extract the ZIP. Upload all files at the same level to a new GitHub repository. In Settings > Pages choose Deploy from a branch, main, / (root). Open the published HTTPS URL. On iPhone use Safari > Share > Add to Home Screen. Keep all filenames unchanged.
-Oracle: open Oracle, tap Speak, grant microphone access, or type. Say 'log 30 minutes cooking', then 'yes' to confirm. Tap Speak on a reply to hear it, or enable automatic narration in Settings. Browser speech recognition may need internet and may be unavailable in installed web apps; use Safari or keyboard dictation as fallback. Recognition may be processed by the browser provider. No external AI API is used. Data is local to the browser; export backups before changing devices or clearing site data. No cloud sync. Offline app shell works after successful first load; speech depends on device. Quest generation is rule-based, not general AI. XP and assessments are game metrics only.
+EXISTENCE: FREE ROAM — V1.1
+Export a backup in Settings before updating. Extract ZIP and replace all nine files in the existing GitHub Pages repository, keeping the same URL and filenames. Reload or close and reopen the installed app after deployment. The original local storage key is unchanged. Import backup if necessary. Oracle is text-only. Quest generation uses weighted skill selection, recent quest memory, task variants, difficulty and optional focus. Ratings and skill priorities influence selection. No AI API or cloud sync. XP is a game metric only.
+
+V1.2: reduced XP, actual-minute quest rewards, seven-day repeat diminishing returns, harder achievement criteria. Existing XP retained; achievement eligibility recalculated. Achievements are titles, not XP bonuses. No multistage rarity quests yet.
+
+V1.3: Home radar chart with assessment and lifetime XP views. Existing storage retained.
+
+V1.4: Home growth priorities, lowest rated skills, unpracticed skills, manual priorities and targeted quests. Assessment scores also influence adaptive selection.
